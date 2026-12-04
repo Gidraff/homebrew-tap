@@ -1,26 +1,26 @@
 class Tfscope < Formula
   desc "Interactive TUI for exploring Terraform/OpenTofu plans, state, and blast radius"
   homepage "https://github.com/Gidraff/tfscope"
-  version "0.1.3"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Gidraff/tfscope/releases/download/v0.1.3/tfscope-v0.1.3-aarch64-apple-darwin.tar.gz"
-      sha256 "bf413a14214e5e35ec1cf5a91056c8209a191f96197b6db0a54be63d037f2989"
+      url "https://github.com/Gidraff/tfscope/releases/download/v0.2.0/tfscope-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b65110c681fc0258f648a694d56b6d81e9c5dded4650fd5bb8e8199622c93ea4"
     else
-      url "https://github.com/Gidraff/tfscope/releases/download/v0.1.3/tfscope-v0.1.3-x86_64-apple-darwin.tar.gz"
-      sha256 "7aedccd2377a8e1b3a0b004e36c380feb03fdf1d39179698847a423420953f58"
+      url "https://github.com/Gidraff/tfscope/releases/download/v0.2.0/tfscope-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "45d47843066d8536a867476a8846eb37c18dad1bbafafa39c27a7533d2c80170"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Gidraff/tfscope/releases/download/v0.1.3/tfscope-v0.1.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f65a48fd13b777fd9920df00bcdc2886b6da4374cd82a2e1ae57b27662ab99be"
+      url "https://github.com/Gidraff/tfscope/releases/download/v0.2.0/tfscope-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8199927daf4f5c3163f21f08b28d717e0c68f7e08833b2517e1bbe869d646a39"
     else
-      url "https://github.com/Gidraff/tfscope/releases/download/v0.1.3/tfscope-v0.1.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7782577e9a71ef1dfd4c14f2b9cdd009ea6ca122a5061ee93fa7ff56a71a19d4"
+      url "https://github.com/Gidraff/tfscope/releases/download/v0.2.0/tfscope-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b8f43b217ed00a4ee9cd21d5d7ddf35fb6b76a289cd819ceaea46a5ea7cbdcea"
     end
   end
 
